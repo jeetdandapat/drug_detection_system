@@ -1,0 +1,19 @@
+{
+  "name": "drug-detection-system",
+  "version": "1.0.0",
+  "description": "AI-Powered Drug Trafficking Detection & Police Monitoring System",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd database && node seedStates.js && node seedHQAdmin.js",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "ai": "cd ai-engine && uvicorn api:app --reload --port 8000",
+    "train": "cd ai-engine && python training/train_model.py"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.3.1",
+    "mongoose": "^9.3.0"
+  }
+}

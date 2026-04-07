@@ -1,0 +1,6 @@
+{
+  "watch": ["controllers", "routes", "middleware", "models", "services", "utils", "server.js"],
+  "ext": "js,json",
+  "ignore": ["node_modules", "logs"],
+  "delay": 1000
+}
